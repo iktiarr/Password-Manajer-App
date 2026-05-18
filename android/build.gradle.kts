@@ -1,7 +1,3 @@
-extra.set("compileSdkVersion", 36)
-extra.set("minSdkVersion", 23)
-extra.set("targetSdkVersion", 36)
-
 allprojects {
     repositories {
         google()
@@ -9,12 +5,16 @@ allprojects {
     }
 }
 
-// rootProject.layout.buildDirectory.set(rootProject.layout.projectDirectory.dir("../build"))
+val newBuildDir: Directory =
+    rootProject.layout.buildDirectory
+        .dir("../../build")
+        .get()
+rootProject.layout.buildDirectory.value(newBuildDir)
 
-// subprojects {
-//     val newSubprojectBuildDir = rootProject.layout.buildDirectory.dir(project.name)
-//     project.layout.buildDirectory.set(newSubprojectBuildDir)
-// }
+subprojects {
+    val newSubprojectBuildDir: Directory = newBuildDir.dir(project.name)
+    project.layout.buildDirectory.value(newSubprojectBuildDir)
+}
 
 subprojects {
     project.evaluationDependsOn(":app")
