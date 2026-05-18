@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "739510495115",
+    "project_id": "passwordmanager-ecd9f",
+    "storage_bucket": "passwordmanager-ecd9f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739510495115:android:1ae3be252b8807feeab18e",
+        "android_client_info": {
+          "package_name": "com.example.masdan_aplikasi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqbRxKpZZAqJ-TR91lh2-fK64lYYrWr74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
